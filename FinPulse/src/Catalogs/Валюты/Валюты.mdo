@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="40cc75c5-a615-4101-9878-a332a95f0607">
+  <producedTypes>
+    <objectType typeId="0651ef1e-57b7-47f6-8b36-7fac5e555105" valueTypeId="a501d968-3825-4a78-8593-decfe2df3aa4"/>
+    <refType typeId="e66b5ed7-4e4a-4123-87c9-4e2acddc31d2" valueTypeId="f14a6db8-05f4-435e-929e-b4e75276327e"/>
+    <selectionType typeId="d6e66c0f-846c-4fce-ac74-2676eba50358" valueTypeId="61da7816-e693-4bc4-ba3d-b8cdb0208969"/>
+    <listType typeId="d19df4aa-7159-4d00-8445-1f038a5f741e" valueTypeId="2011bc94-2214-4f0a-9593-54abede19691"/>
+    <managerType typeId="2c5bb40b-7d9d-4627-a91d-405f793faf13" valueTypeId="61a8d2c6-4c6a-4935-bb4c-5c9a511492ef"/>
+  </producedTypes>
+  <name>Валюты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Валюты</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Валюты.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Валюты.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
